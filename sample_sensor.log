@@ -1,0 +1,6 @@
+2026-12-25 09:00:01 [INFO] dev=STM32F4 temp=22.4 humi=48.0 pm25=28 co2=620
+2026-12-25 09:05:01 [INFO] dev=STM32F4 temp=23.1 humi=49.5 pm25=86 co2=890
+2026-12-25 09:10:02 [WARN] dev=ESP8266 wifi_retry=2 rssi=-78
+2026-12-25 09:15:01 [ERROR] dev=STM32F4 uart_crc_fail count=3
+2026-12-25 09:20:03 [INFO] dev=STM32F4 temp=24.0 humi=51.0 pm25=125 co2=1320
+Set-Content -Path .\sample_sensor.log -Encoding utf8
